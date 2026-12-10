@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#160f25">
+<title>For Wijdane ♡</title>
+<style>
+:root{--bg:#160f25;--pink:#ff91ba;--cream:#fff1e8;--muted:#cbb8d3}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#542544 0%,#281630 45%,var(--bg) 100%);overflow-x:hidden}.stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.7;animation:twinkle 3s infinite ease-in-out}@keyframes twinkle{50%{opacity:.12;transform:scale(.6)}}.wrap{width:min(720px,92%);margin:auto;padding:48px 0 58px;text-align:center;position:relative}.eyebrow{color:var(--pink);letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif}.top-heart{color:var(--pink);font-size:42px;margin:26px 0 8px;animation:pulse 1.7s infinite}@keyframes pulse{50%{transform:scale(1.18)}}h1{font-size:clamp(43px,9vw,76px);line-height:1.03;font-weight:normal;margin:16px 0}h1 span{color:var(--pink);font-style:italic}.intro{color:var(--muted);font:15px/1.85 Arial,sans-serif;max-width:500px;margin:0 auto}.card{margin:30px auto 22px;padding:28px 24px;max-width:570px;border:1px solid #ffffff26;border-radius:24px;background:#ffffff0b;box-shadow:0 20px 70px #0004;backdrop-filter:blur(8px)}.card h2{font-size:27px;font-weight:normal;margin:0 0 13px}.card p{color:#e8d9e9;font:14px/1.9 Arial,sans-serif;margin:0}.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px auto 27px;max-width:570px}.reason{border:1px solid #ffffff20;background:#ffffff09;border-radius:16px;padding:18px 12px;color:#f7dce8;font:13px/1.65 Arial,sans-serif}.reason b{display:block;color:var(--pink);font:20px Georgia,serif;margin-bottom:6px}button{border:0;border-radius:999px;padding:14px 23px;color:#291629;background:var(--pink);font:bold 13px Arial,sans-serif;cursor:pointer;box-shadow:0 8px 28px #ff8fb833;transition:.2s}button:hover{transform:translateY(-2px);box-shadow:0 12px 32px #ff8fb855}.hidden-message{display:none;margin:22px auto 0;max-width:520px;color:#ffe1ec;font-size:21px;line-height:1.65;animation:appear .6s ease both}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.little-note{color:#d5c2da;font:13px/1.8 Arial,sans-serif;margin:25px auto 0;max-width:500px}.footer{color:#a995b1;font:12px Arial,sans-serif;margin-top:38px}.float-heart{position:absolute;bottom:-30px;color:#ff9cbd;animation:floatUp 5s linear forwards;opacity:.8}@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}@media(max-width:460px){.card{padding:24px 18px}.reasons{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<main class="wrap">
+<div class="eyebrow">A tiny universe made just for you</div><div class="top-heart">♡</div>
+<h1>Happy Birthday,<br><span>Wijdane.</span></h1>
+<p class="intro">If I could be with you today, I'd make sure you knew just how special you are. Since I can't be there in person, I made you this little corner of the universe. It's all yours. ♡</p>
+<section class="card"><h2>To my favourite player,</h2><p>Happy birthday, Wijdane. I wish I could celebrate with you, see your smile, and give you the biggest hug. Until I can, I hope this little surprise reminds you that even from far away, you're always close to my heart. I hope today is as lovely as you are.</p></section>
+<div class="eyebrow">Some things I never want you to forget</div>
+<div class="reasons">
+<div class="reason"><b>01 ♡</b>You make my days brighter just by being in them.</div>
+<div class="reason"><b>02 ✨</b>Even the distance can't take away what you mean to me.</div>
+<div class="reason"><b>03 🎮</b>Playing Roblox with you is one of my favourite memories.</div>
+<div class="reason"><b>04 ☾</b>I can't wait for all the memories we haven't made yet.</div>
+</div>
+<section class="card"><h2>Our little Roblox universe 🎮</h2><p>From random adventures to laughing together, every time we play Roblox becomes another little memory I get to keep. It doesn't matter what game we're playing — it's my favourite when I'm playing it with you.</p></section>
+<button id="surprise">Open your birthday surprise ♡</button>
+<div class="hidden-message" id="message">Wijdane, I hope this new year of your life brings you endless happiness, beautiful surprises, and everything you've been wishing for. Keep being you. And save me a spot in your next Roblox game — I still have more memories to make with you. I love you. Happy birthday. ♡</div>
+<p class="little-note">P.S. My birthday is 28 September, so you better remember it too. Maybe one day we'll get to celebrate both of our birthdays side by side. ♡</p>
+<p class="footer">Made with love, from far away. ♡</p>
+</main><script>
+const stars=document.getElementById('stars');for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';stars.appendChild(s)}
+document.getElementById('surprise').addEventListener('click',()=>{document.getElementById('message').style.display='block';document.getElementById('surprise').textContent='One more hug from far away ♡';for(let i=0;i<24;i++){const h=document.createElement('span');h.className='float-heart';h.textContent=['♡','♥','✧','🎮'][i%4];h.style.left=Math.random()*100+'%';h.style.fontSize=(16+Math.random()*20)+'px';h.style.animationDuration=(3+Math.random()*3)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),6500)}});
+</script></body></html>
